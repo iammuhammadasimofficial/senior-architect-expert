@@ -1,0 +1,61 @@
+{
+  "name": "senior-architect-expert",
+  "version": "1.0.0",
+  "description": "Complete toolkit for senior architects with modern tools and best practices. Compatible with Antigravity, Claude Code, Gemini CLI, OpenCode, Cursor, and Codex.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "arch-diagram": "./dist/scripts/architecture-diagram-generator.js",
+    "project-architect": "./dist/scripts/project-architect.js",
+    "dep-analyzer": "./dist/scripts/dependency-analyzer.js",
+    "cost-auditor": "./scripts/cost-auditor.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "arch-diagram": "tsx scripts/architecture-diagram-generator.ts",
+    "project-architect": "tsx scripts/project-architect.ts",
+    "dep-analyzer": "tsx scripts/dependency-analyzer.ts",
+    "cost-auditor": "node scripts/cost-auditor.js",
+    "lint": "eslint scripts/**/*.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "antigravity-skill",
+    "gemini-skill",
+    "claude-code",
+    "cursor",
+    "codex",
+    "opencode",
+    "architecture",
+    "system-design",
+    "ai-architect"
+  ],
+  "author": "Muhammad Asim",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "glob": "^10.4.5",
+    "ora": "^8.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "scripts",
+    "references",
+    "SKILL.md",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mdasim/senior-architect-expert.git"
+  }
+}
